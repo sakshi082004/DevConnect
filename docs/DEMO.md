@@ -1,0 +1,2 @@
+# Seven-minute demo outline
+0:00–0:45: Problem, objective and stack. 0:45–1:30: Registration and dashboard. 1:30–2:30: Profile, skills, projects. 2:30–3:30: Discovery and connection request in second account. 3:30–4:30: Accept, endorse, real-time notification. 4:30–5:20: Markdown blogging. 5:20–6:15: Architecture and Prisma database relationships. 6:15–7:00: Responsive design, test evidence and deployed URLs (only after verified deployment).

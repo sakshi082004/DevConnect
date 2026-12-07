@@ -1,0 +1,1 @@
+import {describe,it,expect} from 'vitest';import {pages} from './api';describe('pagination',()=>{it('handles empty results',()=>expect(pages(0)).toBe(1));it('rounds up',()=>expect(pages(13)).toBe(2));});
